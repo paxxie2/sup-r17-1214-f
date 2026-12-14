@@ -10,3 +10,11 @@ export function sumEvents(events) {
   }
   return total;
 }
+
+export function netChange(events) {
+  return sumEvents(events);
+}
+
+export function isNetCredit(events) {
+  return netChange(events) > 0;
+}
