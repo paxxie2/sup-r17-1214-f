@@ -10,3 +10,7 @@ export function sumEvents(events) {
   }
   return total;
 }
+
+export function closingBalance(openingCents, events) {
+  return openingCents + sumEvents(events);
+}
